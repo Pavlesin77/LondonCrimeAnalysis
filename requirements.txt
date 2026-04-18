@@ -1,0 +1,6 @@
+requests==2.33.0
+pyyaml==6.0.3
+pandas==3.0.2
+pyarrow==23.0.1
+sqlalchemy==2.0.49
+psycopg2-binary==2.9.11

@@ -1,0 +1,9 @@
+venv/
+logs/
+data/
+config.yaml
+__pycache__/
+*.pyc
+.idea/
+notebooks/
+*.iml
